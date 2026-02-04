@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Científica Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <input type="text" id="screen" placeholder="0" readonly>
+        </div>
+        <div class="buttons">
+            <button class="btn sci" onclick="appendValue('Math.sin(')">sin</button>
+            <button class="btn sci" onclick="appendValue('Math.cos(')">cos</button>
+            <button class="btn sci" onclick="appendValue('Math.tan(')">tan</button>
+            <button class="btn special" onclick="clearScreen()">AC</button>
+            <button class="btn special" onclick="deleteLast()">DEL</button>
+
+            <button class="btn sci" onclick="appendValue('Math.log10(')">log</button>
+            <button class="btn sci" onclick="appendValue('Math.sqrt(')">√</button>
+            <button class="btn sci" onclick="appendValue('**')">xʸ</button>
+            <button class="btn sci" onclick="appendValue('(')">(</button>
+            <button class="btn sci" onclick="appendValue(')')">)</button>
+
+            <button class="btn" onclick="appendValue('7')">7</button>
+            <button class="btn" onclick="appendValue('8')">8</button>
+            <button class="btn" onclick="appendValue('9')">9</button>
+            <button class="btn operator" onclick="appendValue('/')">÷</button>
+            <button class="btn sci" onclick="appendValue('Math.PI')">π</button>
+
+            <button class="btn" onclick="appendValue('4')">4</button>
+            <button class="btn" onclick="appendValue('5')">5</button>
+            <button class="btn" onclick="appendValue('6')">6</button>
+            <button class="btn operator" onclick="appendValue('*')">×</button>
+            <button class="btn sci" onclick="appendValue('Math.E')">e</button>
+
+            <button class="btn" onclick="appendValue('1')">1</button>
+            <button class="btn" onclick="appendValue('2')">2</button>
+            <button class="btn" onclick="appendValue('3')">3</button>
+            <button class="btn operator" onclick="appendValue('-')">-</button>
+            <button class="btn equal" onclick="calculate()">=</button>
+
+            <button class="btn zero" onclick="appendValue('0')">0</button>
+            <button class="btn" onclick="appendValue('.')">.</button>
+            <button class="btn operator" onclick="appendValue('+')">+</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
